@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "download_url": "https://github.com/LautaroMelendez/MiDashboard/releases/download/v1.0.0/MiDashboard_v1.0.0_installer.exe",
+  "novedades": "Primera versión oficial"
+}
